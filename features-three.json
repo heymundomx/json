@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -533,6 +533,7 @@
                 "manga/49347/sendou-toki-no-5-funkan",
                 "manga/49557/fuera-de-acto",
                 "manga/49455/que-sera-de-mi-ahora-que-soy-el-juguete-de-tres-chicas-de-la-elite",
+                "manga/49382/shibasaki-san-no-kemonomichi",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
