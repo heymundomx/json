@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -484,11 +484,12 @@
                 "manga/49394/fui-a-filmar-una-telenovela",
                 "manga/49389/gokuaku-reijou-wa-jingi-wo-tsuranuku",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
-                "manga/5838/unmei-no-tsugai-ga-omae-da-nante",
                 "manga/49382/shibasaki-san-no-kemonomichi",
                 "manga/680/kubo-san-wa-boku-mobu-wo-yurusanai",
                 "manga/47578/kasurich",
+                "manga/7771/bye-bye",
                 "manga/5722/mieruko-chan",
+                "manga/5838/unmei-no-tsugai-ga-omae-da-nante",
                 "manga/5492/isekai-nonbiri-nouka",
                 "manga/3919/gochisousama",
                 "manga/36031/peque-o-hongo",
