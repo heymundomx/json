@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -488,10 +488,10 @@
                 "manga/49550/solo-quiero-a-tu-hijo",
                 "manga/5680/nanbaka",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
-                "manga/49382/shibasaki-san-no-kemonomichi",
                 "manga/680/kubo-san-wa-boku-mobu-wo-yurusanai",
                 "manga/47578/kasurich",
                 "manga/7771/bye-bye",
+                "manga/35818/ai-da-koi-dano-shouhosen",
                 "manga/5722/mieruko-chan",
                 "manga/5838/unmei-no-tsugai-ga-omae-da-nante",
                 "manga/5492/isekai-nonbiri-nouka",
