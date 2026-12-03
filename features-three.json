@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -465,6 +465,7 @@
         "https://img5.mangatv.net/library/37634/5c9e810108072.webp",
         "https://img5.mangatv.net/library/2191/5f0dce42dbf22.webp",
         "https://img.mangatv.net/library/6458/60e5ef90da4e3.jpg",
+        "https://img5.mangatv.net/library/32745/654c1879a9084.webp",
         "https://accounts.google.com",
         "https://www.googletagmanager.com"
     ],
