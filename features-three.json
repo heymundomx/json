@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -374,6 +374,7 @@
         "https://img5.mangatv.net/library/49052/6a66afca655a2.jpg",
         "https://img1.mangatv.net/library/2577/5b5a59657fb76.jpg",
         "https://img5.mangatv.net/library/35818/64b420dbb73c2.webp",
+        "https://img.mangatv.net/library/6458/60e5ef90da4e3.jpg",
         "https://img5.mangatv.net/library/5722/6904751c4a074.webp",
         "https://img5.mangatv.net/library/5492/5c9011191e83d.webp",
         "https://img.mangatv.net/library/5838/612bcbe027bdc.jpg",
@@ -451,6 +452,7 @@
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/2577/gang-no-kaikata",
                 "manga/35818/ai-da-koi-dano-shouhosen",
+                "manga/6458/tasuketa-yakuza-ni-nerawaretemasu",
                 "manga/5722/mieruko-chan",
                 "manga/5492/isekai-nonbiri-nouka",
                 "manga/5838/unmei-no-tsugai-ga-omae-da-nante",
