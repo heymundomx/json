@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -627,10 +627,10 @@
                 "manga/48000/neko-to-ryuu",
                 "manga/4049/nozomanu-fushi-no-boukensha",
                 "manga/6970/ringua-dolce",
-                "manga/25285/tonari-ni-kimi-no-nukumori-wo",
                 "manga/32061/renai-fuyuki-todoki",
                 "manga/3971/nan-hao-shang-feng",
                 "manga/42595/te-adoro-maestra",
+                "manga/408/long-night-comes",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/5722/mieruko-chan",
                 "manga/5838/unmei-no-tsugai-ga-omae-da-nante",
