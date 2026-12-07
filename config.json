@@ -1,4 +1,4 @@
 {
-    "vpn": false,
-    "extra": true
+    "vpn": true,
+    "extra": false
 }
