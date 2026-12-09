@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -524,8 +524,8 @@
                 "manga/32285/jinx",
                 "manga/49580/mas-lejos-del-amor-mas-cerca-del-odio",
                 "manga/42238/ultimate-exorcist-kiyoshi",
-                "manga/6970/ringua-dolce",
                 "manga/1958/red-candy",
+                "manga/6970/ringua-dolce",
                 "manga/42960/ip-sae-que-sopla-hacia-han-eum",
                 "manga/9654/let-s-make-it-seductive",
                 "manga/1545/warehouse",
