@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -527,6 +527,7 @@
         "https://img3.mangatv.net/library/49612/6b19f4524b17b.jpg",
         "https://img5.mangatv.net/library/1904/5e156a2dd545f.webp",
         "https://img5.mangatv.net/library/33145/6681b50656c6c.webp",
+        "https://img3.mangatv.net/library/49551/6b09a2ad1dc97.jpg",
         "https://img3.mangatv.net/library/49503/6af4b0c497bd2.jpg",
         "https://img3.mangatv.net/library/49575/6b0f90dc5c815.jpg",
         "https://img3.mangatv.net/library/49599/6b1643b2bc948.jpg",
@@ -606,6 +607,7 @@
                 "manga/49612/musa-interestelar",
                 "manga/1904/uchi-no-kaisha-no-chiisai-senpai-no-hanashi",
                 "manga/33145/unnamed-memory",
+                "manga/49551/reformando-a-la-familia-de-villanos",
                 "manga/49503/mi-juventud-comienza-en-el-anden-de-la-estacion-con-la-gyaru-de-mas-alto-nivel-de-otra-escuela",
                 "manga/49575/muhai-no-futari",
                 "manga/49599/la-reencarnacion-del-archimago-espadachin-en-el-mundo-futurista",
