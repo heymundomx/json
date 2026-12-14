@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -524,9 +524,9 @@
                 "manga/33145/unnamed-memory",
                 "manga/2405/ushiro-no-shonen-kamui-san",
                 "manga/6957/wakamono-no-kuro-mahou-hanare-ga-shinkoku-desu-ga-shuushoku-shite-mitara-taiguu-iishi-shachou-mo-tsukaima-mo-kawaikute-saikou-desu",
-                "manga/33292/aho-ero",
                 "manga/44702/hide-mansion",
                 "manga/49592/encontre-una-familia-que-no-estaba-en-mi-plan-de-adopcion",
+                "manga/46516/adi-s-moratoria",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/5722/mieruko-chan",
                 "manga/6970/ringua-dolce",
