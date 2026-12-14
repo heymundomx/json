@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -517,9 +517,9 @@
                 "manga/39/yankee-jk-kuzuhana-chan",
                 "manga/6957/wakamono-no-kuro-mahou-hanare-ga-shinkoku-desu-ga-shuushoku-shite-mitara-taiguu-iishi-shachou-mo-tsukaima-mo-kawaikute-saikou-desu",
                 "manga/33911/when-trying-to-get-back-at-the-hometown-bullies-another-battle-began",
-                "manga/46516/adi-s-moratoria",
                 "manga/43722/m-nueva-novia-no-es-humana",
                 "manga/43917/sono-bisque-doll-wa-koi-wo-suru-chu",
+                "manga/48486/cuando-posei-a-alguien-termine-convirtiendome-en-una-historia-de-terror",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/5722/mieruko-chan",
                 "manga/6970/ringua-dolce",
@@ -566,7 +566,6 @@
                 "manga/49584/como-enfrentar-el-amor-en-una-emergencia",
                 "manga/49538/en-sus-ojos",
                 "manga/49599/la-reencarnacion-del-archimago-espadachin-en-el-mundo-futurista",
-                "manga/48486/cuando-posei-a-alguien-termine-convirtiendome-en-una-historia-de-terror",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
