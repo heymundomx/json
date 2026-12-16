@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -574,6 +574,7 @@
                 "manga/49503/mi-juventud-comienza-en-el-anden-de-la-estacion-con-la-gyaru-de-mas-alto-nivel-de-otra-escuela",
                 "manga/6236/fujimura-kun-mates",
                 "manga/49544/108p-1-nengo-ni-zettai-108p-suru-hanashi",
+                "manga/4304/shinigami-wa-korosenai",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
