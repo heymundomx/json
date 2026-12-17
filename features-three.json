@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -525,8 +525,8 @@
                 "manga/42496/the-sacred-serpent-s-seduction",
                 "manga/41920/ultimo-punto",
                 "manga/33911/when-trying-to-get-back-at-the-hometown-bullies-another-battle-began",
-                "manga/2476/30-sai-kara-no-coming-out",
                 "manga/49555/un-taxi-poco-romantico",
+                "manga/36857/3-ban-sen-no-campanella",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/5722/mieruko-chan",
                 "manga/6970/ringua-dolce",
@@ -574,7 +574,6 @@
                 "manga/49043/hombre-de-verdad",
                 "manga/24040/shingeki-kyojin-koukou-seishun-tonari-no-mare-gakuen",
                 "manga/49544/108p-1-nengo-ni-zettai-108p-suru-hanashi",
-                "manga/36857/3-ban-sen-no-campanella",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
