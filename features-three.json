@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -574,6 +574,7 @@
                 "manga/49043/hombre-de-verdad",
                 "manga/24040/shingeki-kyojin-koukou-seishun-tonari-no-mare-gakuen",
                 "manga/49544/108p-1-nengo-ni-zettai-108p-suru-hanashi",
+                "manga/36857/3-ban-sen-no-campanella",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
