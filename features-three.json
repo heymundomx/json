@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -554,6 +554,7 @@
                 "manga/32828/kurasu-no-daikirai-na-joshi-to-kekkon-suru-koto-ni-natta",
                 "manga/45807/asesino-de-nivel-dios-soy-la-sombra",
                 "manga/1773/tales-of-demons-and-gods",
+                "manga/2841/kansaijin-to-hukumen-satsujinki",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
