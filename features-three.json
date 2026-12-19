@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -552,6 +552,7 @@
                 "manga/36113/choujin-x",
                 "manga/49071/deseame-si-puedes",
                 "manga/15948/seija-musou-salaryman-isekai-de-ikinokoru-tame-ni-ayumu-michi",
+                "manga/44009/eighteen-s-bed",
                 "manga/2817/futari-ecchi",
                 "manga/32058/el-regreso-del-jugador-congelado",
                 "manga/39/yankee-jk-kuzuhana-chan",
