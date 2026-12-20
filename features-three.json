@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -529,8 +529,8 @@
                 "manga/49646/pizangpazang-romance",
                 "manga/41920/ultimo-punto",
                 "manga/542/sketch",
-                "manga/49047/desire-me-if-you-can",
                 "manga/36405/behind-the-scandal",
+                "manga/46058/una-fiesta-olvidada",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/6970/ringua-dolce",
                 "manga/5838/unmei-no-tsugai-ga-omae-da-nante",
