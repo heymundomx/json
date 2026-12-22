@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -522,8 +522,8 @@
                 "manga/49646/pizangpazang-romance",
                 "manga/542/sketch",
                 "manga/4267/el-perro-de-ilwon",
-                "manga/35804/1-to-10",
                 "manga/42496/the-sacred-serpent-s-seduction",
+                "manga/4577/kore-wa-kitto-yume-no-naka-no-kiss",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/6970/ringua-dolce",
                 "manga/5838/unmei-no-tsugai-ga-omae-da-nante",
