@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -474,6 +474,7 @@
                 "manga/49391/kimi-no-kami-ga-ki-ni-narunda",
                 "manga/48285/el-legendario-prodigio-del-ducado",
                 "manga/390/new-normal",
+                "manga/49382/shibasaki-san-no-kemonomichi",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
