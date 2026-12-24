@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -449,6 +449,7 @@
                 "manga/32662/tank-chair",
                 "manga/49565/monthly-in-the-garden-with-my-landlord",
                 "manga/49167/soulbreak",
+                "manga/49550/solo-quiero-a-tu-hijo",
                 "manga/49691/la-chica-de-otra-escuela-que-es-pesima-para-la-vida",
                 "manga/49563/la-enana-de-al-lado",
                 "manga/43863/hana-himeru-kimi-no-meteor",
