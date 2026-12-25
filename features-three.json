@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -454,6 +454,7 @@
                 "manga/49710/utsurou-kanojo-tachi",
                 "manga/40910/watashi-no-hatsukoi-wa-hazukashisugite-dare-ni-mo-ienai",
                 "manga/48688/yotte-hatsukoi-wa-shoumei-sareta-delta-to-gamma-no-rigakubu-note",
+                "manga/43877/swallow-you-whole",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
