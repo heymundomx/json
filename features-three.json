@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -387,6 +387,14 @@
         "https://mangatv-1.disqus.com",
         "https://uchuujinprojects.disqus.com",
         "https://img5.mangatv.net/library/41907/687673d622559.webp",
+        "https://img3.mangatv.net/library/49616/6b1b59821f692.jpg",
+        "https://img3.mangatv.net/library/49575/6b0f90dc5c815.jpg",
+        "https://img3.mangatv.net/library/49715/6b2e61ef1f56a.jpg",
+        "https://img3.mangatv.net/library/49698/6b2b2fd5ab50e.jpg",
+        "https://img5.mangatv.net/library/40701/6698a02245e17.webp",
+        "https://img5.mangatv.net/library/36314/68ef1e04b9f6c.webp",
+        "https://img3.mangatv.net/library/49710/6b2d205f5c179.jpg",
+        "https://img3.mangatv.net/library/49488/6af06ce861cde.jpg",
         "https://accounts.google.com",
         "https://www.googletagmanager.com"
     ],
