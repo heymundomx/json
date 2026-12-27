@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -554,6 +554,7 @@
                 "manga/49177/hissatsu-reijou-liese",
                 "manga/49713/inou-gakuen-no-saikyou-wa-heion-ni-hisomu",
                 "manga/43241/the-days-of-diamond",
+                "manga/1804/the-boss-is-too-much",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
