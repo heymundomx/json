@@ -1,7 +1,7 @@
 {
     "version": 20270231,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -514,8 +514,8 @@
                 "manga/24488/fushi-to-batsu",
                 "manga/44336/dado-de-la-suerte",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
-                "manga/510/alfa-no-ienoko",
                 "manga/34319/c-mo-sobrevivir-como-un-jugador",
+                "manga/49550/solo-quiero-a-tu-hijo",
                 "manga/36031/peque-o-hongo",
                 "manga/32285/jinx",
                 "manga/1372/low-tide-in-twilight",
@@ -559,7 +559,6 @@
                 "manga/49680/intente-seducirlo-para-que-rompiera-conmigo",
                 "manga/49575/muhai-no-futari",
                 "manga/49704/mi-intencion-es-poner-fin-a-esta-posesion",
-                "manga/49550/solo-quiero-a-tu-hijo",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
