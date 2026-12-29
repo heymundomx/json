@@ -1,7 +1,7 @@
 {
     "version": 20270232,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -37,7 +37,6 @@
         "https://www.worthless-witness.com",
         "https://4a8a7eee95.70867ce841.com",
         "https://ec0bcbbb77.f908e9726e.com",
-        "https://ec0bcbbb77.f908e9726e.com/8f1a79043906c800ade288229a1fdb61.js",
         "https://ccf46908dd.bbcf2be727.com",
         "https://6b2e6fbd65.10e7c46519.com",
         "https://9fea6de01b.3110299367.com",
@@ -573,6 +572,7 @@
                 "manga/49575/muhai-no-futari",
                 "manga/49611/tsue-to-tsurugi-no-wistoria",
                 "manga/45846/los-diarios-de-la-boticaria",
+                "manga/8459/rain-shower",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
@@ -657,7 +657,6 @@
                 ".vl",
                 ".hot",
                 ".dlx.r",
-                "#div-gpt-ad-987654321-0000",
                 ".bixbox:first-of-type > p[style*=\"padding\"]",
                 "div.bixbox[style*=\"padding: 10px 15px\"]"
             ],
