@@ -1,7 +1,7 @@
 {
     "version": 20270232,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -525,9 +525,9 @@
                 "manga/4264/beastars",
                 "manga/35601/segunda-mano",
                 "manga/46520/me-vengare-siendo-amiga-de-los-hijos-de-mis-enemigos",
+                "manga/8459/rain-shower",
                 "manga/41920/ultimo-punto",
                 "manga/49550/solo-quiero-a-tu-hijo",
-                "manga/43722/m-nueva-novia-no-es-humana",
                 "manga/49052/boing-sae-no-kyoki-no-katachi",
                 "manga/36031/peque-o-hongo",
                 "manga/32285/jinx",
@@ -572,7 +572,6 @@
                 "manga/49575/muhai-no-futari",
                 "manga/49611/tsue-to-tsurugi-no-wistoria",
                 "manga/45846/los-diarios-de-la-boticaria",
-                "manga/8459/rain-shower",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
