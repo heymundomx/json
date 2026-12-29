@@ -656,6 +656,7 @@
             "fragment": [
                 "#thememode",
                 ".topmobile",
+                "#live-search_sb",
                 ".shme",
                 ".scrollToTop",
                 ".bigcover",
