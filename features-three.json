@@ -1,7 +1,7 @@
 {
     "version": 20270232,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -524,9 +524,9 @@
                 "manga/1176/kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-nin-no-kanojo",
                 "manga/35183/noa-senpai-wa-tomodachi",
                 "manga/39375/mikoto-chan-no-quiere-ser-odiada",
-                "manga/49616/hazureta-kubiwa-wo-suteru-toki",
                 "manga/49646/pizangpazang-romance",
                 "manga/4264/beastars",
+                "manga/49616/hazureta-kubiwa-wo-suteru-toki",
                 "manga/35601/segunda-mano",
                 "manga/32805/release-that-witch",
                 "manga/8459/rain-shower",
