@@ -1,7 +1,7 @@
 {
     "version": 20270232,
     "versiontwo": 1,
-    "status": true,
+    "status": false,
     "countries": [
         "AR",
         "BZ",
@@ -549,6 +549,7 @@
         "https://img3.mangatv.net/library/49207/6a99e0f6d4558.jpg",
         "https://img3.mangatv.net/library/49732/6b33e56cb6c2b.jpg",
         "https://img5.mangatv.net/library/49066/44c98f19-122f-4d64-9664-c117e81baef6.jpg",
+        "https://img5.mangatv.net/library/6754/6967a685b72d9.webp",
         "https://accounts.google.com",
         "https://www.googletagmanager.com"
     ],
@@ -628,6 +629,7 @@
                 "manga/49207/paso-a-paso",
                 "manga/49732/black-lagoon-soujiya-sawyer-kaitai-gore-gore-musume",
                 "manga/49066/genkai-shuuraku-wo-datsu-shita-renkinjutsushi-tokai-de-saikyou-nano-ga-baremakuru-rougai-domo-ni-wa-iikagen-aiso-ga-tsukimashita",
+                "manga/6754/hikaru-ga-shinda-natsu",
                 "manga/41907/ai-no-senbiki-la-historia-de-c-mo-consegu-una-mam-al-buscar-una-sugar-mom",
                 "leer/.*",
                 "series/.*",
